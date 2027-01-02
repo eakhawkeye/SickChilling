@@ -2668,7 +2668,7 @@ ajv-formats@^3.0.1:
   dependencies:
     ajv "^8.0.0"
 
-ajv-keywords@^5.1.0:
+ajv-keywords@^5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/ajv-keywords/-/ajv-keywords-5.2.0.tgz#4e48967fd3041f9dd29ceac659597f01b6a30c4c"
   integrity sha512-dfljBsGviY8smyQhnwG2g+uvBUKffen07BOEnNG9LC4SbhmTphazg/7Yyrxc87Mm8OzwYWr8uRmJwUX2WgNp9Q==
@@ -2685,7 +2685,7 @@ ajv@^6.12.3, ajv@^6.12.4, ajv@^6.14.0:
     json-schema-traverse "^0.4.1"
     uri-js "^4.2.2"
 
-ajv@^8.0.0, ajv@^8.0.1, ajv@^8.20.0, ajv@^8.6.0:
+ajv@^8.0.0, ajv@^8.0.1, ajv@^8.21.0, ajv@^8.6.0:
   version "8.21.0"
   resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.21.0.tgz#05db1e02490dee4a3c456ae5da516268010e5e85"
   integrity sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==
@@ -3128,10 +3128,10 @@ base64-js@^1.3.1:
   resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
-baseline-browser-mapping@^2.11.45:
-  version "2.11.46"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz#71f6ce7c9f367ce5c729c4eac29ed6291593a61f"
-  integrity sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==
+baseline-browser-mapping@^2.11.46:
+  version "2.11.47"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.47.tgz#b1ac07fc038700016705aef98a9d65aeacd6a9e6"
+  integrity sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==
 
 batch@0.6.1:
   version "0.6.1"
@@ -3310,15 +3310,15 @@ browser-process-hrtime@^1.0.0:
   integrity sha512-9o5UecI3GhkpM6DrXr69PblIuWxPKk9Y0jHBRhdocZ2y7YECBFCsHm79Pr3OyR2AvjhDkabFJaDJMYRazHgsow==
 
 browserslist@^4.24.0, browserslist@^4.28.1, browserslist@^4.29.6:
-  version "4.30.0"
-  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.0.tgz#4af79140dc2d9771b4adbb4ffb87f65b71dab84d"
-  integrity sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==
+  version "4.30.1"
+  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.1.tgz#1a603a94b464068408462bb0b65a455485be7584"
+  integrity sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==
   dependencies:
-    baseline-browser-mapping "^2.11.45"
+    baseline-browser-mapping "^2.11.46"
     caniuse-lite "^1.0.30001835"
-    electron-to-chromium "^1.5.513"
-    node-releases "^2.0.70"
-    update-browserslist-db "^1.4.0"
+    electron-to-chromium "^1.5.517"
+    node-releases "^2.0.72"
+    update-browserslist-db "^1.4.1"
 
 buffer-from@^1.0.0:
   version "1.1.2"
@@ -3608,9 +3608,9 @@ chunkd@^2.0.1:
   integrity sha512-7d58XsFmOq0j6el67Ug9mHf9ELUXsQXYJBkyxhH/k+6Ke0qXRnv0kbemx+Twc6fRJ07C49lcbdgm9FL1Ei/6SQ==
 
 ci-info@^4.0.0, ci-info@^4.3.0:
-  version "4.5.0"
-  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.5.0.tgz#1137cc57dff66ddebae6e697f96938182f19247f"
-  integrity sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==
+  version "4.6.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.6.0.tgz#cfc6050c41bd4bfb0cb9348edaaa326f1015bc3d"
+  integrity sha512-cT43wWlggUbkNe0aQQo9qvHOnvrFdIQ8M2wJTz8Ezn3jHLpXpN+DQaOVLC/F7+51mk3WFmqiX3Jf5G5orCxffg==
 
 ci-parallel-vars@^1.0.1:
   version "1.0.1"
@@ -4472,7 +4472,7 @@ ejs@^3.1.10, ejs@^3.1.8:
   dependencies:
     jake "^10.8.5"
 
-electron-to-chromium@^1.5.513:
+electron-to-chromium@^1.5.517:
   version "1.5.518"
   resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.518.tgz#2140709aa9b29530a2b20ff61cfb14d77054e59f"
   integrity sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==
@@ -4531,9 +4531,9 @@ enhanced-resolve@^0.9.1:
     tapable "^0.1.8"
 
 enhanced-resolve@^5.27.2:
-  version "5.27.3"
-  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.3.tgz#1ea27cf342dcf89d413d527def7bef09fcaccac6"
-  integrity sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==
+  version "5.29.0"
+  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.29.0.tgz#3cca4d585ec7a1ff1e988d0dba129f5f5299df41"
+  integrity sha512-KM4F/Lc4VUoMZgUOadihSzih4E8VYBhqACwPFmlPMvzYQ1WVzaqu4otwOQPsV54iA57LRrDpwIOakcWiqT260g==
   dependencies:
     graceful-fs "^4.2.4"
     tapable "^2.3.3"
@@ -6446,9 +6446,9 @@ http-proxy-agent@^5.0.0:
     debug "4"
 
 http-proxy-middleware@^2.0.9:
-  version "2.0.12"
-  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-2.0.12.tgz#8701838e1495d854fa1f77e368697da32349402d"
-  integrity sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==
+  version "2.0.13"
+  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-2.0.13.tgz#3e62cd427ff52d0bff0472db43e6bf33e7e977ef"
+  integrity sha512-1hq2hT7wkGSguSTT9OSLU/tjQulKvedqA3a7LeVkPh9hP8eC7jdJt1dZWYmc7XW5TyzCHYxxHGWic4Vj42fVQA==
   dependencies:
     "@types/http-proxy" "^1.17.8"
     http-proxy "^1.18.1"
@@ -7240,17 +7240,17 @@ js-types@^1.0.0:
   integrity sha512-bfwqBW9cC/Lp7xcRpug7YrXm0IVw+T9e3g4mCYnv0Pjr3zIzU9PCQElYU9oSGAWzXlbdl9X5SAMPejO9sxkeUw==
 
 js-yaml@^3.13.0, js-yaml@^3.14.1, js-yaml@^3.15.0:
-  version "3.15.3"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.15.3.tgz#03657a64a63c779ecea31c2a9d737cb8a3dede87"
-  integrity sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.16.1.tgz#912593f2c3fd596ef42045a7b3ebc385fd574af6"
+  integrity sha512-GchxiaprixHMafHAfgVFV6IL6jG4g0WdtCtbXh1RmTrqKuCsvvnbmnHAIxjrcq2n5XM3vpU5RBrFKpR1aZlgCw==
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
 js-yaml@^4.1.0, js-yaml@^4.3.2:
-  version "4.3.3"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.3.tgz#05026444ba28c5fcb391f1cc6a318784b9f26687"
-  integrity sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==
+  version "4.4.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.4.1.tgz#7bd3bb0b0f185ed3a1dcbd9d58990027c918a2f8"
+  integrity sha512-svwIS0SE9q6RonYg6FL30Xo+7Lia6Rr4/YcsYiOjxmxjiMQIiaAtB/qD8/8hgmyEJ+UM1eckVlHRbN9Ambu6VQ==
   dependencies:
     argparse "^2.0.1"
 
@@ -8026,9 +8026,9 @@ minimist@^1.2.0, minimist@^1.2.5, minimist@^1.2.6:
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
 
 minimizer-webpack-plugin@^5.16.3:
-  version "5.16.3"
-  resolved "https://registry.yarnpkg.com/minimizer-webpack-plugin/-/minimizer-webpack-plugin-5.16.3.tgz#854a1a5092e4c9ff70b817364ef153c7962335b2"
-  integrity sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/minimizer-webpack-plugin/-/minimizer-webpack-plugin-5.17.0.tgz#d1a334973e6a26c6f66e8123107cb09d95666c04"
+  integrity sha512-OulhruGZ9Ea4OE6kkVO1XGLCQ+F3H54f48IzSdVSjedZ30WEWDBmsggZ12rwjQ9Lhoc9GHO8q7lPst3mzmwC5w==
   dependencies:
     jest-worker "^27.4.5"
     schema-utils "^4.8.5"
@@ -8301,7 +8301,7 @@ node-gyp@^9.0.0:
     tar "^6.1.2"
     which "^2.0.2"
 
-node-releases@^2.0.70:
+node-releases@^2.0.72:
   version "2.0.72"
   resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.72.tgz#9b9a6974ae43e2fe27ca39945cd892ea47e729a3"
   integrity sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==
@@ -9979,14 +9979,14 @@ saxes@^3.1.5:
     xmlchars "^2.1.1"
 
 schema-utils@^4.0.0, schema-utils@^4.2.0, schema-utils@^4.8.5, schema-utils@^4.8.8:
-  version "4.8.8"
-  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.8.tgz#559bd6757706c21605d2f61316d701715945f105"
-  integrity sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==
+  version "4.8.9"
+  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.9.tgz#f0105182664d0595bded8283fcc871dada9b3eda"
+  integrity sha512-efSN1zBTefav5omhYG5oUddq8VmjILk7h4FhFMHxgP9LSo8Eo0PyWY8UvPUTGR+DAGKUTLr/lZ23ZLaihF+vAg==
   dependencies:
     "@types/json-schema" "^7.0.15"
-    ajv "^8.20.0"
+    ajv "^8.21.0"
     ajv-formats "^3.0.1"
-    ajv-keywords "^5.1.0"
+    ajv-keywords "^5.2.0"
 
 scoped-regex@^2.0.0:
   version "2.1.0"
@@ -11346,7 +11346,7 @@ upath@^1.2.0:
   resolved "https://registry.yarnpkg.com/upath/-/upath-1.2.0.tgz#8f66dbcd55a883acdae4408af8b035a5044c1894"
   integrity sha512-aZwGpamFO61g3OlfT7OQCHqhGnW43ieH9WZeP7QxN/G/jS4jfqUkZxoryvJgVPEcrl5NL/ggHsSmLMHuH64Lhg==
 
-update-browserslist-db@^1.4.0:
+update-browserslist-db@^1.4.1:
   version "1.4.1"
   resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz#fb0e77f353490b26c1b7ed7166bf3a8caffc27eb"
   integrity sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==
@@ -11505,9 +11505,9 @@ walk-up-path@^1.0.0:
   integrity sha512-hwj/qMDUEjCU5h0xr90KGCf0tg0/LgJbmOWgrWKYlcJZM7XvquvUJZ0G/HMGr7F7OQMOUuPHWP9JpriinkAlkg==
 
 watchpack@^2.6.4:
-  version "2.9.0"
-  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.9.0.tgz#e4db82255bcd195972bfa41c43140498ed25f889"
-  integrity sha512-K+glJ8igl2fU2AAuAqa2bdIS0tE+3qRBz4ZsBNJsHvlze11ep65b9WmxFiH8aVGnzD6dVbfALoEdOgbQ0aDRCA==
+  version "2.9.3"
+  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.9.3.tgz#8338387ddd4fd08fcad0b6760e8661bb23d32317"
+  integrity sha512-MK+8dB2dTRthB7txx/Za6QvJZE/yiEpCKYRZJ94/TxW8ry50gq8W1jWRFG6ZGPuUUQmjvMAHsQzoaa02XjS2Fw==
   dependencies:
     graceful-fs "^4.1.2"
 
@@ -11618,9 +11618,9 @@ webpack-sources@^1.4.3:
     source-map "~0.6.1"
 
 webpack-sources@^3.8.0:
-  version "3.8.1"
-  resolved "https://registry.yarnpkg.com/webpack-sources/-/webpack-sources-3.8.1.tgz#7cf75ecf24983e53725398acdf6ddfe7fa89af81"
-  integrity sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==
+  version "3.8.2"
+  resolved "https://registry.yarnpkg.com/webpack-sources/-/webpack-sources-3.8.2.tgz#c073dd66b12f1e58365d980fb77edeb4ffba3605"
+  integrity sha512-cauv7BBmEmRWy4H6++uGu08MF3CrUtFZeOSBo8Ak6cY4huNjh6w//lglBdRGwFEgH6MawJdmIEMSqpM0Zm1EfA==
 
 webpack@^5.90.2:
   version "5.114.5"
